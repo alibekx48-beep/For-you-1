@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<title>Sen uchun taklifnoma</title>
+<meta name="claude:search" content="Romantik taklifnoma sahifasi: 3D kulib turgan odamcha, kayfiyat, vaqt va joy tanlash. Ba’zi tugmalar bosilmay qochib ketadi. Pushti-lavanda rangdagi glassmorfizm uslubida, uchrashuvga taklif qiluvchi interaktiv o‘yin.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;margin:0}
+body{font-family:Quicksand,system-ui,sans-serif;color:#4a2a5e;background:linear-gradient(135deg,#f6c8e6,#d9c6f5 55%,#e9c3ef);overflow:hidden}
+#red{position:fixed;inset:0;background:linear-gradient(135deg,#ff6b88,#d81f4f 60%,#a8123f);opacity:0;transition:opacity .25s;z-index:0;pointer-events:none}
+body.bad #red{opacity:1}
+.blob{position:fixed;border-radius:50%;filter:blur(40px);opacity:.7;z-index:0;animation:drift 14s ease-in-out infinite alternate}
+.b1{width:260px;height:260px;background:#ff9fd0;top:-60px;left:-60px}
+.b2{width:300px;height:300px;background:#b99cff;bottom:-80px;right:-80px;animation-delay:-5s}
+.b3{width:180px;height:180px;background:#ffd0ec;top:45%;left:60%;animation-delay:-9s}
+@keyframes drift{to{transform:translate(40px,-30px) scale(1.15)}}
+.heart{position:fixed;bottom:-30px;z-index:1;pointer-events:none;opacity:.75;animation:rise linear forwards}
+@keyframes rise{to{transform:translateY(-115vh) rotate(25deg);opacity:0}}
+.page{position:fixed;inset:0;display:none;align-items:center;justify-content:center;padding:16px;z-index:2}
+.page.on{display:flex}
+.card{width:min(420px,100%);padding:22px 22px 28px;text-align:center;border-radius:32px;background:rgba(255,255,255,.28);border:1px solid rgba(255,255,255,.6);box-shadow:0 12px 40px rgba(120,60,150,.25),inset 0 1px 0 rgba(255,255,255,.7);backdrop-filter:blur(22px) saturate(160%);-webkit-backdrop-filter:blur(22px) saturate(160%);animation:pop .6s cubic-bezier(.2,1.3,.4,1)}
+@keyframes pop{from{opacity:0;transform:translateY(24px) scale(.94)}}
+h1{font-family:"Great Vibes",cursive;font-weight:400;font-size:2.6rem;line-height:1.1;margin:6px 0 8px;color:#7a2e8e;text-shadow:0 2px 12px rgba(255,255,255,.8)}
+p{margin:0 0 16px;font-weight:500}
+.glass{font:700 1.05rem Quicksand,sans-serif;color:#5b2a78;padding:13px 26px;margin:6px;border-radius:999px;cursor:pointer;background:rgba(255,255,255,.4);border:1px solid rgba(255,255,255,.75);box-shadow:0 6px 20px rgba(150,80,180,.25),inset 0 1px 0 #fff;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);transition:transform .15s,background .2s}
+.glass:hover{transform:translateY(-2px)}
+.glass:active{transform:scale(.96)}
+.main{background:linear-gradient(135deg,rgba(255,120,190,.85),rgba(170,120,255,.85));color:#fff;border-color:rgba(255,255,255,.8);z-index:5;position:relative}
+.dodge{position:relative;z-index:3}
+.dodge.fly{position:fixed;z-index:50;transition:left .25s,top .25s}
+.row{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;min-height:64px}
+.ph{display:inline-block}
+.chips .glass{padding:11px 18px;margin:5px}
+.chips .glass.sel{background:linear-gradient(135deg,#ff8fc8,#a98bff);color:#fff}
+.cd{font-size:.9rem;opacity:.85;margin-top:10px}
+#note{position:fixed;left:50%;bottom:calc(14px + env(safe-area-inset-bottom,0px));transform:translate(-50%,30px);opacity:0;z-index:60;width:min(440px,92%);padding:12px 18px;border-radius:20px;text-align:center;font-size:.92rem;font-weight:700;color:#5b2a78;background:rgba(255,255,255,.4);border:1px solid rgba(255,255,255,.7);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);transition:.5s}
+#note.show{opacity:1;transform:translate(-50%,0)}
+.hero{width:170px;height:187px;margin:-6px auto 0;animation:float 3s ease-in-out infinite;filter:drop-shadow(0 14px 14px rgba(120,50,150,.3))}
+@keyframes float{50%{transform:translateY(-8px)}}
+.eye{transform-box:fill-box;transform-origin:center;animation:blink 2s infinite}
+@keyframes blink{0%,88%{transform:scaleY(1)}93%{transform:scaleY(.06)}100%{transform:scaleY(1)}}
+.big{font-size:1.25rem;line-height:1.6}
+.big b{color:#c2185b}
+</style>
+</head>
+<body>
+<div id="red"></div>
+<div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+
+<template id="hero">
+<svg class="hero" viewBox="0 0 200 220" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<radialGradient id="skin" cx="35%" cy="28%" r="80%"><stop offset="0" stop-color="#fff3e6"/><stop offset=".55" stop-color="#ffd4b8"/><stop offset="1" stop-color="#eba487"/></radialGradient>
+<radialGradient id="body" cx="35%" cy="25%" r="85%"><stop offset="0" stop-color="#ffb3dc"/><stop offset=".6" stop-color="#ff7fbf"/><stop offset="1" stop-color="#c94fa0"/></radialGradient>
+<radialGradient id="hair" cx="35%" cy="25%" r="85%"><stop offset="0" stop-color="#8a5a6e"/><stop offset="1" stop-color="#3d2133"/></radialGradient>
+<radialGradient id="iris" cx="40%" cy="35%" r="70%"><stop offset="0" stop-color="#8a5a3a"/><stop offset="1" stop-color="#2b1a12"/></radialGradient>
+</defs>
+<ellipse cx="100" cy="212" rx="48" ry="7" fill="rgba(90,40,110,.25)"/>
+<path d="M48 205c0-38 22-58 52-58s52 20 52 58z" fill="url(#body)"/>
+<path d="M100 188c-9-8-14-13-14-19a8 8 0 0 1 14-5 8 8 0 0 1 14 5c0 6-5 11-14 19z" fill="#fff" opacity=".85"/>
+<circle cx="100" cy="92" r="68" fill="url(#skin)"/>
+<path d="M32 88c-4-50 36-72 72-66 36 4 66 28 64 68-14-26-34-36-60-36-26 0-52 8-76 34z" fill="url(#hair)"/>
+<ellipse cx="72" cy="40" rx="22" ry="9" fill="#fff" opacity=".25" transform="rotate(-25 72 40)"/>
+<ellipse cx="62" cy="118" rx="14" ry="9" fill="#ff8fb0" opacity=".55"/>
+<ellipse cx="138" cy="118" rx="14" ry="9" fill="#ff8fb0" opacity=".55"/>
+<g class="eye"><ellipse cx="72" cy="92" rx="14" ry="17" fill="#fff"/><g class="pup"><circle cx="72" cy="94" r="9" fill="url(#iris)"/><circle cx="69" cy="90" r="3" fill="#fff"/></g></g>
+<g class="eye"><ellipse cx="128" cy="92" rx="14" ry="17" fill="#fff"/><g class="pup"><circle cx="128" cy="94" r="9" fill="url(#iris)"/><circle cx="125" cy="90" r="3" fill="#fff"/></g></g>
+<path d="M60 70q12-8 24 0M116 70q12-8 24 0" stroke="#3d2133" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M78 124q22 24 44 0" stroke="#b5384f" stroke-width="5" fill="#fff" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+</template>
+
+<section class="page on" id="p0"><div class="card" data-hero>
+<h1>Sen uchun maxsus taklifnoma</h1>
+<p>Kichkina bir syurpriz seni kutmoqda…</p>
+<button class="glass main" data-go="1">Boshlash</button>
+</div></section>
+
+<section class="page" id="p1"><div class="card" data-hero>
+<h1>Kayfiyating qanaqa?</h1>
+<div class="row">
+<button class="glass main" data-go="2">Yaxshi</button>
+<button class="glass dodge" data-bad>Oʻrtacha</button>
+<button class="glass dodge" data-bad>Yomon</button>
+</div></div></section>
+
+<section class="page" id="p2"><div class="card" data-hero>
+<h1>Men bilan uchrashishga rozimisan?</h1>
+<div class="row">
+<button class="glass main" data-go="3" data-yes>Ha</button>
+<button class="glass dodge" data-bad>Yoʻq</button>
+</div>
+<div class="cd">Javob uchun <b id="cd">10</b> soniya bor…</div>
+</div></section>
+
+<section class="page" id="p3"><div class="card" data-hero>
+<h1>Soat nechida qulay?</h1>
+<p>Kunduzgi 14:00 dan 17:00 gacha</p>
+<div class="chips" id="chips"></div>
+<button class="glass main" id="timeOk" disabled style="opacity:.5;margin-top:10px">Davom etish</button>
+</div></section>
+
+<section class="page" id="p4"><div class="card" data-hero>
+<h1>Qayerda uchrashamiz?</h1>
+<div class="row">
+<button class="glass dodge" data-vib>Dubay</button>
+<button class="glass dodge" data-vib>Maldiv</button>
+<button class="glass dodge" data-vib>Parij</button>
+</div>
+<button class="glass main" data-go="5" id="phone">Telefonda kelishamiz</button>
+</div></section>
+
+<section class="page" id="p5"><div class="card" data-hero>
+<h1>Rahmat, jonim!</h1>
+<p class="big">Eʼtibor uchun rahmat! Men seni <b id="fp">telefonda kelishilgan joy</b>da soat <b id="ft"></b> da kutib qolaman 💖</p>
+<p>Javoblaringni menga yuborib qo‘y 👇</p>
+<a class="glass main" id="tg" target="_blank" rel="noopener" href="https://t.me/xudoyqulovvu" style="display:inline-block;text-decoration:none">Telegramda xabar yuborish 💌</a>
+</div></section>
+
+<div id="note"></div>
+
+<script>
+var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return [].slice.call((r||document).querySelectorAll(s))};
+var cur=0,timer=null,chosenTime='',fliers=[],autoYes=false;
+
+// character in every card
+$$('[data-hero]').forEach(function(c){c.insertBefore($('#hero').content.cloneNode(true),c.firstChild)});
+document.addEventListener('pointermove',function(e){
+  $$('.pup').forEach(function(p){
+    var r=p.getBoundingClientRect(),dx=e.clientX-(r.left+r.width/2),dy=e.clientY-(r.top+r.height/2),d=Math.hypot(dx,dy)||1,k=Math.min(4,d/30);
+    p.style.transform='translate('+dx/d*k+'px,'+dy/d*k+'px)';
+  });
+});
+
+function vib(p){try{navigator.vibrate&&navigator.vibrate(p)}catch(e){}}
+function flash(){vib([120,60,120]);document.body.classList.add('bad');setTimeout(function(){document.body.classList.remove('bad')},650)}
+function note(t){var n=$('#note');n.textContent=t;n.classList.add('show')}
+
+function go(n){
+  fliers.forEach(function(f){f.b.remove();f.ph.remove()});fliers=[];
+  clearInterval(timer);
+  $$('.page').forEach(function(p){p.classList.remove('on')});
+  $('#p'+n).classList.add('on');cur=n;
+  if(n==2)startCountdown();
+  if(n==5)finale();
+}
+$$('[data-go]').forEach(function(b){b.addEventListener('click',function(){go(+b.dataset.go)})});
+
+// dodging buttons
+function fly(b,bad){
+  if(b.classList.contains('busy'))return;
+  if(!b.classList.contains('fly')){
+    var r=b.getBoundingClientRect(),ph=document.createElement('span');
+    ph.className='ph';ph.style.width=r.width+'px';ph.style.height=r.height+'px';
+    b.parentNode.insertBefore(ph,b);document.body.appendChild(b);
+    b.classList.add('fly');b.style.left=r.left+'px';b.style.top=r.top+'px';
+    fliers.push({b:b,ph:ph});
+  }
+  var w=b.offsetWidth,h=b.offsetHeight,x,y,t=0;
+  do{x=10+Math.random()*(innerWidth-w-20);y=60+Math.random()*(innerHeight-h-130);t++}
+  while(t<12&&Math.hypot(x-parseFloat(b.style.left),y-parseFloat(b.style.top))<120);
+  b.style.left=x+'px';b.style.top=y+'px';
+}
+$$('.dodge').forEach(function(b){
+  var bad=b.hasAttribute('data-bad');
+  function hit(e){e.preventDefault();e.stopPropagation();if(bad)flash();else vib(60);fly(b,bad)}
+  b.addEventListener('pointerdown',hit);
+  b.addEventListener('touchstart',hit,{passive:false});
+  b.addEventListener('click',function(e){e.preventDefault();e.stopPropagation()});
+});
+document.addEventListener('pointermove',function(e){
+  if(e.pointerType==='touch')return;
+  $$('.dodge').forEach(function(b){
+    if(!b.closest('.page.on')&&!b.classList.contains('fly'))return;
+    if(b.classList.contains('fly')&&!$('#p'+cur).querySelector('.card'))return;
+    var r=b.getBoundingClientRect();
+    if(Math.hypot(e.clientX-(r.left+r.width/2),e.clientY-(r.top+r.height/2))<Math.max(r.width,70)*.9){fly(b,b.hasAttribute('data-bad'))}
+  });
+});
+
+// Ha page: 10 s countdown, auto-yes
+function startCountdown(){
+  var s=10;$('#cd').textContent=s;
+  timer=setInterval(function(){
+    s--;$('#cd').textContent=s;
+    if(s<=0){
+      clearInterval(timer);
+      autoYes=true;note('10 soniya ichida javob bermading, shuning uchun men sening oʻrningga “Ha” deb yozdim 😉💕');
+      setTimeout(function(){go(3)},900);
+    }
+  },1000);
+}
+$('[data-yes]').addEventListener('click',function(){autoYes=false;note('Ha dedingiz, rahmat! 🥰')});
+
+// time chips
+['14:00','14:30','15:00','15:30','16:00','16:30','17:00'].forEach(function(t){
+  var b=document.createElement('button');b.className='glass';b.textContent=t;
+  b.onclick=function(){
+    $$('#chips .glass').forEach(function(x){x.classList.remove('sel')});
+    b.classList.add('sel');chosenTime=t;vib(30);
+    var ok=$('#timeOk');ok.disabled=false;ok.style.opacity=1;
+  };
+  $('#chips').appendChild(b);
+});
+$('#timeOk').onclick=function(){if(chosenTime)go(4)};
+
+// finale
+function love(){
+  var h=document.createElement('div');h.className='heart';h.textContent=['💖','💗','💕','✨','🌸'][Math.random()*5|0];
+  h.style.left=Math.random()*100+'vw';h.style.fontSize=14+Math.random()*22+'px';
+  h.style.animationDuration=6+Math.random()*6+'s';document.body.appendChild(h);
+  setTimeout(function(){h.remove()},12500);
+}
+function finale(){
+  $('#ft').textContent=chosenTime;
+  var msg='Taklifnomaga javobim 💌\nKayfiyatim: Yaxshi\nUchrashuvga: Ha'+(autoYes?' (10 soniyada javob bermadim, avtomatik “Ha” berildi 😄)':'')+'\nVaqt: '+chosenTime+'\nJoy: telefonda kelishamiz 💖';
+  $('#tg').href='https://t.me/xudoyqulovvu?text='+encodeURIComponent(msg);
+  for(var i=0;i<30;i++)setTimeout(love,i*80);
+  vib([80,40,80,40,200]);
+}
+setInterval(love,900);
+</script>
+</body>
+</html>
